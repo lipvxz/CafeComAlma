@@ -1,0 +1,90 @@
+body {
+  font-family: 'Georgia', serif;
+  background-color: #fdf6f0;
+  color: #4b2e2e;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #d2b48c;
+  padding: 1em;
+}
+
+/* Menu hamburguer */
+.menu-toggle {
+  display: none;
+  font-size: 2em;
+  cursor: pointer;
+  padding: 1em;
+  color: #4b2e2e;
+}
+
+/* Menu padrão */
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Links */
+nav a {
+  text-decoration: none;
+  color: #4b2e2e;
+  font-weight: bold;
+  padding: 0.5em;
+}
+
+section {
+  padding: 2em;
+  border-bottom: 1px solid #e0cfc2;
+}
+
+section img {
+  max-width: 250px;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 1em;
+}
+form input, form textarea, form button {
+  display: block;
+  margin: 1em 0;
+  padding: 0.5em;
+  width: 100%;
+  max-width: 400px;
+}
+
+footer {
+  text-align: center;
+  background-color: #d2b48c;
+  padding: 1em;
+}
+
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    display: none;
+    background-color: #fdf6f0;
+    padding: 1em;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav a {
+    text-align: center;
+    border-bottom: 1px solid #e0cfc2;
+  }
+}
+
